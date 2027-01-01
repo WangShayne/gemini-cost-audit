@@ -1,0 +1,15 @@
+{
+  "currency": "USD",
+  "note": "EXAMPLE ONLY - invented numbers to show the format. Replace with prices from the provider's official pricing page before any real decision.",
+  "models": {
+    "flash-main":  {"tier": 2,
+      "old": {"input_per_1m": 0.30, "output_per_1m": 2.50, "cached_input_per_1m": 0.075},
+      "new": {"input_per_1m": 0.60, "output_per_1m": 5.00, "cached_input_per_1m": 0.15}},
+    "flash-lite":  {"tier": 1,
+      "old": {"input_per_1m": 0.10, "output_per_1m": 0.40, "cached_input_per_1m": 0.025},
+      "new": {"input_per_1m": 0.10, "output_per_1m": 0.40, "cached_input_per_1m": 0.025}},
+    "pro-main":    {"tier": 3,
+      "old": {"input_per_1m": 1.25, "output_per_1m": 10.00, "cached_input_per_1m": 0.31},
+      "new": {"input_per_1m": 1.25, "output_per_1m": 10.00, "cached_input_per_1m": 0.31}}
+  }
+}
